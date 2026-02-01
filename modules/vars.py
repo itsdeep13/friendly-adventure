@@ -3,18 +3,18 @@
 import os
 from os import environ
 
-API_ID = int(environ.get("API_ID", "22484497"))
-API_HASH = environ.get("API_HASH", "c38cb053916c47a97590c244663cbaef")
-BOT_TOKEN = environ.get("BOT_TOKEN", "8116807783:AAG3QW7m7rIaPPvtAzfTvxVMHq2og_UWwtQ")
+API_ID = int(environ.get("API_ID", "27473563"))
+API_HASH = environ.get("API_HASH", "bc2ea0765ac96bb474891b0243f44390")
+BOT_TOKEN = environ.get("BOT_TOKEN", " ")
 
-OWNER = int(environ.get("OWNER", "6252997817"))
+OWNER = int(environ.get("OWNER", "6363345131"))
 CREDIT = environ.get("CREDIT", '𓍯𝙎𝙪𝙟𝙖𝙡⚝')
 cookies_file_path = os.getenv("cookies_file_path", "youtube_cookies.txt")
 
-TOTAL_USER = os.environ.get('TOTAL_USERS', '6252997817').split(',')
+TOTAL_USER = os.environ.get('TOTAL_USERS', '6363345131,6252997817').split(',')
 TOTAL_USERS = [int(user_id) for user_id in TOTAL_USER]
 
-AUTH_USER = os.environ.get('AUTH_USERS', '6252997817').split(',')
+AUTH_USER = os.environ.get('AUTH_USERS', '6252997817,6363345131').split(',')
 AUTH_USERS = [int(user_id) for user_id in AUTH_USER]
 if int(OWNER) not in AUTH_USERS:
     AUTH_USERS.append(int(OWNER))
@@ -33,6 +33,7 @@ photoyt = 'https://tinypic.host/images/2025/03/18/YouTube-Logo.wine.png' #https:
 photocp = 'https://tinypic.host/images/2025/03/28/IMG_20250328_133126.jpg'
 photozip = 'https://envs.sh/cD_.jpg'
 # .....,.....,.......,...,.......,....., .....,.....,.......,...,.
+
 
 
 
